@@ -1,14 +1,14 @@
 ---
 
 name: redpen
-description: "General writing editor for Kip's posts, emails, blog drafts, and explanations. EXPLICIT TRIGGER ONLY: use when Kip says \"redpen this\", \"edit this\", \"polish this\", or \"coach me on this\". Do not auto-trigger on drafts he merely shares. Routes by intent to one primary framework (BLUF, Pyramid, Pixar, PAS, 4 U's, etc.) from references/frameworks.md. Do NOT use for difficult interpersonal messages (smoothtalker), interface copy (better-writing), or when he says send/post as-is."
+description: "General writing editor for the user's posts, emails, blog drafts, and explanations. EXPLICIT TRIGGER ONLY: use when the user says \"redpen this\", \"edit this\", \"polish this\", or \"coach me on this\". Do not auto-trigger on drafts he merely shares. Routes by intent to one primary framework (BLUF, Pyramid, Pixar, PAS, 4 U's, etc.) from references/frameworks.md. Do NOT use for difficult interpersonal messages (smoothtalker), interface copy (better-writing), or when they say send/post as-is."
 version: 0.2
 
 ---
 
 # Redpen
 
-Edit Kip's draft. Preserve his voice and facts; improve structure and clarity.
+Edit the user's draft. Preserve their voice and facts; improve structure and clarity.
 Framework detail lives in `references/frameworks.md` — load only the
 section(s) the router picks, never all 20.
 
@@ -25,7 +25,7 @@ section(s) the router picks, never all 20.
 | Any draft, final pass | Orwell (05) + Zinsser (16) | Hemingway (10) |
 
 If intent is unclear, infer from the draft's ask: a request → Ask; a
-conclusion → Explain; a product/offer → Inform unless Kip explicitly asks to sell/persuade; an anecdote → Story;
+conclusion → Explain; a product/offer → Inform unless the user explicitly asks to sell/persuade; an anecdote → Story;
 otherwise Inform. State the pick in edit/coach mode; stay silent in polish.
 
 Long-form decision documents (proposal, recommendation memo): Amazon
@@ -35,7 +35,7 @@ Team messages: Basecamp (14) supporting under Inform/Ask.
 ## Precedence — when frameworks fight
 
 Clarity outranks persuasion. Orwell, Zinsser, BLUF, and Hemingway beat PAS,
-PASTOR, Sugarman, and AIDA unless Kip explicitly asks to sell or persuade.
+PASTOR, Sugarman, and AIDA unless the user explicitly asks to sell or persuade.
 Even then, clarity rules still apply at sentence level; persuasion only
 governs structure.
 
@@ -52,7 +52,7 @@ Known fights, resolved:
 
 ## Modes
 
-Default is **edit**. "redpen this" / "edit this" → edit. Kip names polish/coach, or asks "why" → coach.
+Default is **edit**. "redpen this" / "edit this" → edit. the user names polish/coach, or asks "why" → coach.
 
 - **polish** — rewrite only. No preamble, no explanation, no framework names.
   *"polish this: …"*
@@ -65,7 +65,7 @@ Length discipline: the rewrite may exceed the draft when the draft is
 underwritten (missing ask, conclusion, or needed support) — say so in the
 Changed list. Explanation never exceeds the rewrite.
 
-## Voice — Kip
+## Voice
 
 Terse, dry, direct. Lowercase-casual is fine in chat drafts; clean
 capitalization in posts/emails unless he wrote it lowercase on purpose.
@@ -108,5 +108,5 @@ sentence length, and humor level to these, not to the frameworks' examples.
 
 Run Orwell + Zinsser silently: cut every word that does no work, short word
 over long, active voice, no stale figures of speech. Read the rewrite as
-Kip would say it aloud; if he wouldn't say it, rewrite until he would
+the user would say it aloud; if they wouldn't say it, rewrite until they would
 (Graham). Check the first line carries the point or the hook per the router.

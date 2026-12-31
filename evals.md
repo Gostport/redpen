@@ -1,7 +1,7 @@
 # Personal Editor — Eval Set v0.1
 
 Six drafts, one per intent. Run each in the mode named. Score pass/fail per
-criterion; a rewrite Kip would not send is a fail regardless of criteria.
+criterion; a rewrite the user would not send is a fail regardless of criteria.
 Expected rewrites marked **KIP TO FILL** — his judgment is the standard,
 not the model's. Fill them after the first run by keeping the version he
 accepts (edited by him if needed) as the regression target.
@@ -24,7 +24,7 @@ Draft:
 
 Pass criteria:
 - Router: Start With Your Ask primary; subject line carries ask + day
-  (e.g. `ACTION - Confirm Thursday` shape, exact words Kip's call).
+  (e.g. `ACTION - Confirm Thursday` shape, exact words the user's call).
 - First sentence is the ask, not a greeting or throat-clear.
 - Polish shape: rewrite only, no explanation, no framework names.
 - No invented deadline/time beyond "Thursday" already in the draft.
@@ -85,7 +85,7 @@ Pass criteria:
   stated once, plainly (precedence: no stacked agitation).
 - One clear next step at the end.
 - No fabricated numbers, users, testimonials, or results.
-- Voice still Kip: dry, no hype words, no banned list violations.
+- Voice still the user's: dry, no hype words, no banned list violations.
 - Polish shape: rewrite only.
 
 Expected rewrite: **KIP TO FILL**
