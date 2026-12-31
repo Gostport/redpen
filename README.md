@@ -47,8 +47,12 @@ Explicit trigger only — it never edits a draft you merely shared:
 - "polish this: …" → rewrite only
 - "coach me on this: …" → rewrite + changes + one lesson
 
-Before first use, replace the voice anchors in SKILL.md with samples of
-your own writing. The ones in this repo are the author's.
+**Before first use, replace the voice anchors.** SKILL.md ships with
+placeholder anchors (`[ANCHOR 1 — paste a sample of your writing here]`,
+etc.). Paste 3–5 samples of your own writing — a post, an email, a blog
+paragraph — in their place. The editor matches register, sentence length,
+and humor level to those samples. Skip this step and you get the generic
+voice description instead of yours, which is half the point of the skill.
 
 ## Evals
 
