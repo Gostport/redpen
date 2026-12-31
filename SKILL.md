@@ -1,7 +1,7 @@
 ---
 
 name: redpen
-description: General writing editor for Kip's posts, emails, blog drafts, and explanations. EXPLICIT TRIGGER ONLY: use when Kip says "redpen this", "edit this", "polish this", or "coach me on this". Do not auto-trigger on drafts he merely shares. Routes by intent to one primary framework (BLUF, Pyramid, Pixar, PAS, 4 U's, etc.) from references/frameworks.md. Do NOT use for difficult interpersonal messages (smoothtalker), interface copy (better-writing), or when he says send/post as-is.
+description: "General writing editor for Kip's posts, emails, blog drafts, and explanations. EXPLICIT TRIGGER ONLY: use when Kip says \"redpen this\", \"edit this\", \"polish this\", or \"coach me on this\". Do not auto-trigger on drafts he merely shares. Routes by intent to one primary framework (BLUF, Pyramid, Pixar, PAS, 4 U's, etc.) from references/frameworks.md. Do NOT use for difficult interpersonal messages (smoothtalker), interface copy (better-writing), or when he says send/post as-is."
 version: 0.2
 
 ---
